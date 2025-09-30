@@ -1,0 +1,162 @@
+/* Main */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    gap: 0.5rem;
+}
+
+.btn-add {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #1173d4;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-add:hover {
+    background-color: #0f66c1;
+}
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px,1fr));
+    gap: 1rem;
+}
+
+.product-card {
+    background-color: #f6f7f8;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: 0.3s;
+    margin-bottom: 1rem;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 0.75rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-info h3 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.product-info p {
+    font-size: 0.875rem;
+    margin: 0.25rem 0 0.75rem;
+    color: #617589;
+}
+
+.product-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: auto;
+}
+
+.product-actions button {
+    flex: 1;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.edit-btn {
+    background-color: rgba(17,115,212,0.1);
+    color: #1173d4;
+}
+
+.edit-btn:hover {
+    background-color: rgba(17,115,212,0.2);
+}
+
+.delete-btn {
+    background-color: rgba(239,68,68,0.1);
+    color: #ef4444;
+}
+
+.delete-btn:hover {
+    background-color: rgba(239,68,68,0.2);
+}
+
+/* Responsive */
+@media (min-width: 768px) and (max-width: 1024px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        height: 100vh; /* Chiều cao full màn hình */
+        overflow: hidden; /* Không scroll body */
+    }
+
+    header {
+        flex: 0 0 auto; /* Header cố định */
+    }
+
+    main {
+        flex: 1 1 auto; /* Chiếm phần còn lại */
+        overflow-y: auto; /* Cho phép scroll vertical nếu nhiều sản phẩm */
+        padding: 1rem;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(180px,1fr));
+        gap: 0.75rem;
+    }
+
+    .btn-add {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .modal .modal-container {
+        width: 80%;
+    }
+}

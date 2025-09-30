@@ -1,0 +1,119 @@
+/* Main */
+main {
+    flex: 1;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+/* Dashboard cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.card {
+    background-color: var(--card-bg-light);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    transition: 0.2s;
+}
+
+body.dark .card {
+    background-color: var(--card-bg-dark);
+}
+
+.card p:first-child {
+    font-size: 0.875rem;
+    color: var(--gray-500);
+    margin: 0;
+}
+
+.card .value {
+    margin-top: 0.25rem;
+    font-size: 1.75rem;
+    font-weight: bold;
+}
+
+.card .change {
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--green);
+}
+
+/* Sales Overview */
+.sales-overview {
+    margin-top: 2rem;
+    background-color: var(--card-bg-light);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+body.dark .sales-overview {
+    background-color: var(--card-bg-dark);
+}
+
+.sales-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.sales-header div p:first-child {
+    font-size: 1rem;
+    color: var(--gray-500);
+    margin: 0;
+}
+
+.sales-header div p.value {
+    font-size: 2.25rem;
+    font-weight: bold;
+    margin: 0.25rem 0;
+}
+
+.sales-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.sales-buttons button {
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+    border: none;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.sales-buttons button.active {
+    background-color: var(--card-bg-light);
+}
+
+body.dark .sales-buttons button.active {
+    background-color: var(--card-bg-dark);
+}
+
+.chart-container {
+    margin-top: 1.5rem;
+    height: 200px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        display: none;
+    }
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Shop</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a class="logo" href="home.html">
+                <span>📱</span>
+                MobileShop
+            </a>
+            <nav>
+                <a href="home.html" class="active">Home</a>
+                <a href="products.html">Products</a>
+                <a href="categories.html">Categories</a>
+                <a href="finance.html">Finance</a>
+                <a href="setting.html">Setting</a>
+            </nav>
+            <div class="header-right">
+                <button class="btn-logout">LogOut</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <h2>Dashboard</h2>
+        <div class="cards">
+            <div class="card">
+                <p>Revenue</p>
+                <p class="value">$25,000</p>
+                <p class="change">+10%</p>
+            </div>
+            <div class="card">
+                <p>Products</p>
+                <p class="value">150</p>
+                <p class="change">+5%</p>
+            </div>
+            <div class="card">
+                <p>New Orders</p>
+                <p class="value">30</p>
+                <p class="change">+8%</p>
+            </div>
+            <div class="card">
+                <p>Customers</p>
+                <p class="value">120</p>
+                <p class="change">+3%</p>
+            </div>
+        </div>
+
+        <div class="sales-overview">
+            <div class="sales-header">
+                <div>
+                    <p>Sales Trend</p>
+                    <p class="value">$25,000</p>
+                    <p class="change">+10% Last 30 Days</p>
+                </div>
+                <div class="sales-buttons">
+                    <button class="active">Monthly</button>
+                    <button>Yearly</button>
+                </div>
+            </div>
+            <div class="chart-container">
+                <svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 472 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="chartGradient" x1="0" x2="0" y1="0" y2="150" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#1173d4" stop-opacity="0.2"></stop>
+                            <stop offset="1" stop-color="#1173d4" stop-opacity="0"></stop>
+                        </linearGradient>
+                    </defs>
+                    <path d="M0 109 C18 109 18 21 36 21 C54 21 54 41 72 41 C90 41 90 93 108 93 C126 93 126 33 144 33 C162 33 162 101 180 101 C198 101 198 61 216 61 C234 61 234 45 252 45 C270 45 270 121 288 121 C306 121 306 149 324 149 C342 149 342 1 360 1 C378 1 378 81 396 81 C414 81 414 129 432 129 C450 129 450 25 472 25 V150 H0 Z" fill="url(#chartGradient)"></path>
+                    <path d="M0 109 C18 109 18 21 36 21 C54 21 54 41 72 41 C90 41 90 93 108 93 C126 93 126 33 144 33 C162 33 162 101 180 101 C198 101 198 61 216 61 C234 61 234 45 252 45 C270 45 270 121 288 121 C306 121 306 149 324 149 C342 149 342 1 360 1 C378 1 378 81 396 81 C414 81 414 129 432 129 C450 129 450 25 472 25" stroke="#1173d4" stroke-width="2" stroke-linecap="round"></path>
+                </svg>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const logOutBtn = document.querySelector('.btn-logout')
+        logOutBtn.onclick = () => {
+            window.location.href = 'index.html'
+        }
+    </script>
+
+</body>
+</html>
